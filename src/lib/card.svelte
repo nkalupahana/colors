@@ -16,7 +16,7 @@
 		display: flex;
 		flex-direction: column;
 		width: 100%;
-		height: 70dvh;
+		height: 40dvh;
 		gap: 8px;
 	}
 
