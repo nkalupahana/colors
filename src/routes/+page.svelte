@@ -9,6 +9,11 @@
 
 	onMount(() => {
 		colors = shuffle(data.colors);
+
+		document.addEventListener('visibilitychange', () => {
+			colors = shuffle(colors);
+			window.scrollTo(0, 0);
+		});
 	});
 </script>
 
