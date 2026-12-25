@@ -35,6 +35,7 @@
 			justify-content: space-between;
 			width: 100%;
 			padding: 8px 12px;
+			color: contrast-color(var(--color));
 
 			.hex {
 				font-family: monospace;
