@@ -23,6 +23,25 @@
 
 <style>
 	:global {
+		/* Custom global styles */
+		html,
+		body {
+			font-family:
+				system-ui,
+				-apple-system,
+				BlinkMacSystemFont,
+				'Segoe UI',
+				Roboto,
+				Oxygen,
+				Ubuntu,
+				Cantarell,
+				'Open Sans',
+				'Helvetica Neue',
+				sans-serif;
+			background-color: #f2f2f2;
+			scrollbar-width: none;
+		}
+
 		/* CSS reset https://www.joshwcomeau.com/css/custom-css-reset/ */
 		/* 1. Use a more-intuitive box-sizing model */
 		*,
@@ -90,22 +109,6 @@
 		h5,
 		h6 {
 			text-wrap: balance;
-		}
-
-		/* Custom global styles */
-		body {
-			font-family:
-				system-ui,
-				-apple-system,
-				BlinkMacSystemFont,
-				'Segoe UI',
-				Roboto,
-				Oxygen,
-				Ubuntu,
-				Cantarell,
-				'Open Sans',
-				'Helvetica Neue',
-				sans-serif;
 		}
 	}
 </style>
