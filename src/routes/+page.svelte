@@ -66,7 +66,7 @@
 	.refresh {
 		all: unset;
 		cursor: pointer;
-		margin-top: 2px;
+		margin-top: 4px;
 	}
 
 	.spinning {
